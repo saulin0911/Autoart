@@ -27,6 +27,10 @@ export default async function FinanciamentoPage({
       <section className="section" style={{ paddingTop: "1.5rem" }}>
         <div className="wrap two">
           <div>
+            <span className="eyebrow">Condições facilitadas</span>
+            <h2 style={{ marginTop: ".3rem", marginBottom: "1.1rem", fontSize: "clamp(1.4rem,3vw,1.9rem)" }}>
+              Parcelas que cabem no bolso
+            </h2>
             <ul className="feature-list">
               <li><IconCheck className="chk" />Até 60x no financiamento</li>
               <li><IconCheck className="chk" />Até 21x no cartão de crédito</li>
