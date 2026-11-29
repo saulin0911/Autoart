@@ -16,15 +16,21 @@ export default async function FinanciamentoPage({
 
   return (
     <>
-      <section className="section" style={{ paddingTop: "calc(env(safe-area-inset-top,0px) + 110px)" }}>
-        <div className="wrap two" style={{ alignItems: "start" }}>
+      <div className="wrap pagehead">
+        <div className="crumb">Início / Financiamento</div>
+        <h1>Financiamento</h1>
+        <p>
+          Trabalhamos com os principais bancos. Conte o que você procura e a equipe retorna com as
+          condições e a melhor parcela para o seu perfil — sem surpresa com juros.
+        </p>
+      </div>
+      <section className="section" style={{ paddingTop: "1.5rem" }}>
+        <div className="wrap two">
           <div>
-            <div className="crumb">Início / Financiamento</div>
-            <h1 style={{ fontSize: "clamp(1.8rem,4vw,2.7rem)", marginBottom: ".6rem" }}>Financiamento</h1>
-            <p style={{ color: "var(--muted)", marginBottom: "1.4rem", maxWidth: "46ch" }}>
-              Trabalhamos com os principais bancos. Conte o que você procura e a equipe retorna com as
-              condições e a melhor parcela para o seu perfil — sem surpresa com juros.
-            </p>
+            <span className="eyebrow">Condições facilitadas</span>
+            <h2 style={{ marginTop: ".3rem", marginBottom: "1.1rem", fontSize: "clamp(1.4rem,3vw,1.9rem)" }}>
+              Parcelas que cabem no bolso
+            </h2>
             <ul className="feature-list">
               <li><IconCheck className="chk" />Até 60x no financiamento</li>
               <li><IconCheck className="chk" />Até 21x no cartão de crédito</li>
